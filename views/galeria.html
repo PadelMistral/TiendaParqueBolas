@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Galería de fotos de BeniPark. Juegos, fiestas y cumpleaños infantiles en nuestro parque de bolas en Valencia.">
+    <title>BeniPark | Galería</title>
+    <!-- Font Awesome iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../assets/images/logo_playground.png" sizes="32x32">
+    <!-- Estilos comunes y de galería -->
+    <link rel="stylesheet" href="../css/comun.css">
+    <link rel="stylesheet" href="../css/galeria.css">
+</head>
+
+<body >
+
+    <!-- Cabecera fija -->
+    <header id="cabecera">
+        <div class="cont_principal cont_hdr">
+            <a href="../index.html" id="logo">
+                <img src="../assets/images/logo_playground.png" alt="BeniPark - Inicio">
+            </a>
+            <!-- Menú de navegación -->
+            <nav id="menu">
+                <ul>
+                    <li><a href="../index.html" class="lnk_nav"><i class="fa-solid fa-house"></i> Inicio</a></li>
+                    <li><a href="galeria.html" class="lnk_nav activo"><i class="fa-solid fa-image"></i> Galería</a></li>
+                    <li><a href="presupuesto.html" class="lnk_nav"><i class="fa-solid fa-calculator"></i>Presupuesto</a>
+                    </li>
+                    <li><a href="contacto.html" class="lnk_nav"><i class="fa-solid fa-map"></i> Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Cabecera de página -->
+        <section class="titulo_pg aparecer">
+            <div class="cont_principal">
+                <h1><i class="fa-solid fa-camera"></i> Galería de fotos</h1>
+                <p>Haz clic en una imagen para ampliarla</p>
+            </div>
+        </section>
+        <!-- seccion galeria -->
+        <div class="sec">
+            <div class="cont_principal">
+                <div class="cont_filtros">
+                    <button type="button" class="btn_filt activo" id="todos">Todos</button>
+                    <button type="button" class="btn_filt" id="juegos">Juegos</button>
+                    <button type="button" class="btn_filt" id="fiestas">Fiestas</button>
+                    <button type="button" class="btn_filt" id="cumples">Cumpleaños</button>
+                </div>
+                <div id="cont_gal"></div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Modal para ver foto ampliada -->
+    <div id="modal_img" class="no_se_ve" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+        <button type="button" id="btn_cierra_modal" aria-label="Cerrar imagen">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <img id="img_modal" src="../assets/images/2.jpg" alt="Modal">
+        <p id="tit_modal"></p>
+    </div>
+
+    <!-- Pie de página -->
+    <footer id="pie">
+        <div class="cont_principal cont_pie">
+            <div id="cont_redes">
+                <a href="https://instagram.com" class="red_ig" aria-label="Instagram" title="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://facebook.com" class="red_fb" aria-label="Facebook" title="Facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="https://tiktok.com" class="red_tk" aria-label="TikTok" title="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+                <a href="https://whatsapp.com" class="red_wa" aria-label="WhatsApp" title="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+            <p><i class="fa-solid fa-location-dot"></i> Calle Plátanos 34, 46025 Valencia</p>
+            <p><a href="../index.html#aviso-legal">Aviso legal</a> &mdash; BeniPark &copy; 2026</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/scroll.js"></script>
+    <script src="../js/galeria.js"></script>
+
+</body>
+
+</html>

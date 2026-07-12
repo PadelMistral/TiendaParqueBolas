@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="BeniPark - Parque de bolas en Benicalap, Valencia. Cumpleaños infantiles, toboganes, piscina de bolas y mucho más para niños de 0 a 12 años.">
+    <title>BeniPark | Inicio</title>
+    <!-- Font Awesome iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./assets/images/logo_playground.png" sizes="32x32">
+    <!-- Estilos comunes y de inicio -->
+    <link rel="stylesheet" href="./css/comun.css">
+    <link rel="stylesheet" href="./css/inicio.css">
+</head>
+
+<body id="pg_inicio">
+
+    <!-- Cabecera fija con logo y navegación -->
+    <header id="cabecera">
+        <div class="cont_principal cont_hdr">
+            <!-- Logo -->
+            <a href="./index.html" id="logo">
+                <img src="./assets/images/logo_playground.png" alt="BeniPark - Inicio">
+            </a>
+            <!-- Menú de navegación -->
+            <nav id="menu">
+                <ul>
+                    <li><a href="./index.html" class="lnk_nav activo"><i class="fa-solid fa-house"></i> Inicio</a></li>
+                    <li><a href="./views/galeria.html" class="lnk_nav"><i class="fa-solid fa-image"></i> Galería</a>
+                    </li>
+                    <li><a href="./views/presupuesto.html" class="lnk_nav"><i class="fa-solid fa-calculator"></i>
+                            Presupuesto</a></li>
+                    <li><a href="./views/contacto.html" class="lnk_nav"><i class="fa-solid fa-map"></i> Contacto</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Sección 1: Hero / Portada -->
+        <section id="sec_portada">
+            <div class="cont_principal txt_centro">
+                <h1><img src="./assets/images/Gemini_Generated_Image_dm3y5vdm3y5vdm3y.png" alt="BeniPark Logo"
+                        width="280"></h1>
+                <a href="./views/presupuesto.html" class="btn_main">
+                    <i class="fa-solid fa-calendar-check"></i> Reserva tu fiesta
+                </a>
+            </div>
+        </section>
+
+        <!-- Sección 2: Carrusel de fotos -->
+        <section class="sec">
+            <div class="cont_principal aparecer">
+                <h2><i class="fa-solid fa-images"></i> Fotos del parque</h2>
+                <div id="cont_carrusel">
+                    <button type="button" id="btn_prev" class="btn_carr" aria-label="Foto anterior">
+                        <i class="fa-solid fa-angle-left"></i>
+                    </button>
+                    <ul id="lista_carrusel">
+                        <li class="item_slide activo">
+                            <img src="./assets/images/dino_4_800x450.jpeg" alt="Piscina de bolas de BeniPark">
+                            <p class="txt_slide">Piscina de bolas</p>
+                        </li>
+                        <li class="item_slide">
+                            <img src="./assets/images/Ico-Equi-5.jpeg" alt="Toboganes de BeniPark">
+                            <p class="txt_slide">Toboganes</p>
+                        </li>
+                        <li class="item_slide">
+                            <img src="./assets/images/parque-infantil-las-bolas-lo-mejor-de-getafe-12-600x375.webp"
+                                alt="Zona de cumpleaños">
+                            <p class="txt_slide">Cumpleaños</p>
+                        </li>
+                        <li class="item_slide">
+                            <img src="./assets/images/ilusion-paterna-1024x683.jpg" alt="Zona de juegos para niños">
+                            <p class="txt_slide">Zona 0-12 años</p>
+                        </li>
+                    </ul>
+                    <button type="button" id="btn_next" class="btn_carr" aria-label="Foto siguiente">
+                        <i class="fa-solid fa-angle-right"></i>
+                    </button>
+                    <!-- Puntos indicadores del carrusel generados por JS -->
+                    <div id="puntos_carr"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 3: Quiénes somos -->
+        <section class="sec">
+            <div class="cont_principal aparecer">
+                <h2><i class="fa-solid fa-users"></i> Quiénes somos</h2>
+                <div class="cont_2col">
+                    <div>
+                        <p>Somos un parque de bolas ubicado en el barrio de Benicalap, Valencia. Abrimos en 2023 porque
+                            en la zona faltaba un espacio donde los niños pudieran jugar y divertirse con seguridad.</p>
+                        <p>Contamos con toboganes, piscina de bolas, colchonetas y monitores especializados que
+                            supervisan a los más pequeños en todo momento.</p>
+                    </div>
+                    <!-- Cuadro de datos destacados -->
+                    <div class="caja_info">
+                        <h3>Datos del parque</h3>
+                        <ul>
+                            <li><i class="fa-solid fa-check"></i> Abiertos desde 2023</li>
+                            <li><i class="fa-solid fa-check"></i> Niños de 0 a 12 años</li>
+                            <li><i class="fa-solid fa-check"></i> Máximo 40 niños</li>
+                            <li><i class="fa-solid fa-check"></i> Barrio de Benicalap</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 4: Lo que tenemos -->
+        <section class="sec bg_amarillo">
+            <div class="cont_principal aparecer">
+                <h2><i class="fa-solid fa-gamepad"></i> Lo que tenemos</h2>
+                <div class="cont_tarjetas">
+                    <article class="tarj">
+                        <i class="fa-solid fa-person-running"></i>
+                        <h3>Zona de juegos</h3>
+                        <p>Bolas, toboganes, túneles y colchonetas para saltar y trepar.</p>
+                    </article>
+                    <article class="tarj">
+                        <i class="fa-solid fa-cake-candles"></i>
+                        <h3>Cumpleaños</h3>
+                        <p>Tarta, merienda, animador y sala privada para la celebración.</p>
+                    </article>
+                    <article class="tarj">
+                        <i class="fa-solid fa-ticket"></i>
+                        <h3>Entrada libre</h3>
+                        <p>Ven por la tarde y juega sin reservar. Paga a la entrada.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 5: Noticias (cargadas con AJAX desde noticias.json) -->
+        <section class="sec bg_rosa">
+            <div class="cont_principal">
+                <h2><i class="fa-solid fa-newspaper"></i> Últimas noticias</h2>
+                <p class="txt_centro">Lo más reciente del parque</p>
+                <!-- Este contenedor se rellena dinámicamente con noticias.js -->
+                <div id="cont_noticias">
+                    <p class="txt_carga">
+                        <i class="fa-solid fa-spinner fa-spin"></i> Cargando noticias...
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer id="pie">
+        <div class="cont_principal cont_pie">
+            <!-- Iconos de redes sociales -->
+            <div id="cont_redes">
+                <a href="https://instagram.com" class="red_ig" aria-label="Instagram" title="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://facebook.com" class="red_fb" aria-label="Facebook" title="Facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="https://tiktok.com" class="red_tk" aria-label="TikTok" title="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+                <a href="https://whatsapp.com" class="red_wa" aria-label="WhatsApp" title="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+            <p><i class="fa-solid fa-location-dot"></i> Calle Plátanos 34, 46025 Valencia</p>
+            <p><a href="#aviso-legal">Aviso legal</a> &mdash; BeniPark &copy; 2026</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="./js/scroll.js"></script>
+    <script src="./js/carrusel.js"></script>
+    <script src="./js/noticias.js"></script>
+
+</body>
+
+</html>

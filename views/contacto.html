@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Cómo llegar a BeniPark, parque de bolas en Calle Plátanos 34, Benicalap, Valencia. Mapa interactivo y cálculo de ruta.">
+    <title>BeniPark | Contacto</title>
+    <!-- Font Awesome iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../assets/images/logo_playground.png" sizes="32x32">
+    <!-- CSS del mapa -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <!-- Estilos comunes y de contacto -->
+    <link rel="stylesheet" href="../css/comun.css">
+    <link rel="stylesheet" href="../css/contacto.css">
+</head>
+
+<body>
+    <!-- Cabecera fija -->
+    <header id="cabecera">
+        <div class="cont_principal cont_hdr">
+            <a href="../index.html" id="logo">
+                <img src="../assets/images/logo_playground.png" alt="BeniPark - Inicio">
+            </a>
+            <!-- Menú de navegación -->
+            <nav id="menu">
+                <ul>
+                    <li><a href="../index.html" class="lnk_nav"><i class="fa-solid fa-house"></i> Inicio</a></li>
+                    <li><a href="galeria.html" class="lnk_nav"><i class="fa-solid fa-image"></i> Galería</a></li>
+                    <li><a href="presupuesto.html" class="lnk_nav"><i class="fa-solid fa-calculator"></i>
+                            Presupuesto</a></li>
+                    <li><a href="contacto.html" class="lnk_nav activo"><i class="fa-solid fa-map"></i> Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Cabecera de página -->
+        <section class="titulo_pg aparecer">
+            <div class="cont_principal">
+                <h1><i class="fa-solid fa-map-location-dot"></i> Contacto y ubicación</h1>
+                <p>Encuéntranos en el corazón de Benicalap, Valencia</p>
+            </div>
+        </section>
+
+        <div class="sec aparecer">
+            <div class="cont_principal cont_contacto">
+
+                <div id="datos_park">
+                    <h2>BeniPark</h2>
+                    <p>Calle Plátanos 34</p>
+                    <p>46025 Valencia (Benicalap)</p>
+
+                    <h3>Teléfono y correo</h3>
+                    <ul id="lista_cont">
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <a href="tel:963485455">963 485 455</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <a href="mailto:info@benipark.es">info@benipark.es</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            Lunes a Domingo, 10:00 – 20:00 h
+                        </li>
+                    </ul>
+
+                    <button type="button" id="btn_ruta" class="btn_main">
+                        <i class="fa-solid fa-car"></i> Calcular ruta
+                    </button>
+
+                    <p id="txt_ruta"></p>
+                </div>
+
+                <!-- Mapa -->
+                <div>
+                    <div id="mapa" title="Mapa de ubicación de BeniPark"></div>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer id="pie">
+        <div class="cont_principal cont_pie">
+            <div id="cont_redes">
+                <a href="https://instagram.com" class="red_ig" aria-label="Instagram" title="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://facebook.com" class="red_fb" aria-label="Facebook" title="Facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="https://tiktok.com" class="red_tk" aria-label="TikTok" title="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+                <a href="https://whatsapp.com" class="red_wa" aria-label="WhatsApp" title="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+            <p><i class="fa-solid fa-location-dot"></i> Calle Plátanos 34, 46025 Valencia</p>
+            <p><a href="../index.html">Aviso legal</a> &mdash; BeniPark &copy; 2026</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPT mapa -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Scripts -->
+    <script src="../js/scroll.js"></script>
+    <script src="../js/mapa.js"></script>
+
+</body>
+
+</html>

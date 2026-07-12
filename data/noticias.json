@@ -1,0 +1,28 @@
+{
+  "noticias": [
+    {
+      "id": 1,
+      "titulo": "Nuevo tobogan gigante",
+      "fecha": "2026-02-10",
+      "resumen": "Hemos puesto un tobogan nuevo en la zona de juegos. A los niños les flipa, hay cola para bajar."
+    },
+    {
+      "id": 2,
+      "titulo": "Promo cumpleaños de marzo",
+      "fecha": "2026-03-01",
+      "resumen": "Si reservas un cumple en marzo te regalamos globos con helio y una sesion de fotos gratis."
+    },
+    {
+      "id": 3,
+      "titulo": "Horario de verano",
+      "fecha": "2026-06-01",
+      "resumen": "En julio y agosto abrimos de 10 a 21h todos los dias. Mas horas para jugar con las bolas."
+    },
+    {
+      "id": 4,
+      "titulo": "Fiesta de fin de curso",
+      "fecha": "2026-05-20",
+      "resumen": "El cole de al lado vino con 30 niños y lo pasaron genial. Ya nos han reservado para el año que viene."
+    }
+  ]
+}

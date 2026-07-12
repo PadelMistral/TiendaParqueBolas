@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeniPark | Presupuesto</title>
+    <!-- Font Awesome iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../assets/images/logo_playground.png">
+    <!-- Estilos xomunes y presupuesto -->
+    <link rel="stylesheet" href="../css/comun.css">
+    <link rel="stylesheet" href="../css/presupuesto.css">
+</head>
+
+<body>
+
+    <!-- Cabecera fija -->
+    <header id="cabecera">
+        <div class="cont_principal cont_hdr">
+            <!-- Logo -->
+            <a href="../index.html" id="logo">
+                <img src="../assets/images/logo_playground.png" alt="BeniPark">
+            </a>
+            <!-- Menú -->
+            <nav id="menu">
+                <ul>
+                    <li><a href="../index.html" class="lnk_nav"><i class="fa-solid fa-house"></i> Inicio</a></li>
+                    <li><a href="galeria.html" class="lnk_nav"><i class="fa-solid fa-image"></i> Galería</a></li>
+                    <li><a href="presupuesto.html" class="lnk_nav activo"><i class="fa-solid fa-calculator"></i>
+                            Presupuesto</a></li>
+                    <li><a href="contacto.html" class="lnk_nav"><i class="fa-solid fa-map"></i> Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Título -->
+        <section class="titulo_pg aparecer">
+            <div class="cont_principal">
+                <h1><i class="fa-solid fa-calculator"></i> Solicita presupuesto</h1>
+                <p>Rellena el formulario y calcula el precio de tu fiesta</p>
+            </div>
+        </section>
+
+        <!-- Formulario -->
+        <div class="sec aparecer">
+            <div class="cont_principal">
+
+                <form id="form_presu">
+
+                    <!-- Datos de contacto -->
+                    <fieldset>
+                        <legend>Datos de contacto</legend>
+
+                        <div class="fila_inp">
+                            <label for="nombre">Nombre</label>
+                            <input type="text" id="nombre" placeholder="Ej: María" required>
+                            <span class="msg_err" id="err_nom"></span>
+                        </div>
+
+                        <div class="fila_inp">
+                            <label for="apellidos">Apellidos</label>
+                            <input type="text" id="apellidos" placeholder="Ej: García López" required>
+                            <span class="msg_err" id="err_ape"></span>
+                        </div>
+
+                        <div class="fila_inp">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" placeholder="Ej: 963485455" required>
+                            <span class="msg_err" id="err_tel"></span>
+                        </div>
+
+                        <div class="fila_inp">
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" placeholder="Ej: nombre@correo.com" required>
+                            <span class="msg_err" id="err_mail"></span>
+                        </div>
+                    </fieldset>
+
+                    <!-- Opciones del pack -->
+                    <fieldset>
+                        <legend>Opciones del pack</legend>
+
+                        <div class="fila_inp">
+                            <p><strong>Producto</strong></p>
+                            <div class="lista_ops">
+                                <label>
+                                    <input type="radio" name="producto" value="8" checked>
+                                    Entrada libre 2 horas (8 €)
+                                </label>
+                                <label>
+                                    <input type="radio" name="producto" value="120">
+                                    Fiesta básica (120 €)
+                                </label>
+                                <label>
+                                    <input type="radio" name="producto" value="200">
+                                    Fiesta completa (200 €)
+                                </label>
+                                <label>
+                                    <input type="radio" name="producto" value="280">
+                                    Pack VIP (280 €)
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="fila_inp">
+                            <label for="plazo">Días de antelación</label>
+                            <input type="number" id="plazo" min="1" max="365" value="30" required>
+                            <p class="descuento">Con más antelación, tendrás descuento</p>
+                            <span class="msg_err" id="err_plazo"></span>
+                        </div>
+
+                        <div class="fila_inp">
+                            <p><strong>Extras opcionales</strong></p>
+                            <div class="lista_ops">
+                                <label>
+                                    <input type="checkbox" name="extras" value="35">
+                                    Tarta personalizada (+35 €)
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="extras" value="50">
+                                    Animador (+50 €)
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="extras" value="25">
+                                    Reportaje fotográfico (+25 €)
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="extras" value="40">
+                                    Merienda reforzada (+40 €)
+                                </label>
+                            </div>
+                        </div>
+
+                        <div id="cont_total" class="fila_inp">
+                            <p>Total estimado</p>
+                            <div id="total">8,00 €</div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Envio presupuesto -->
+                    <fieldset>
+                        <legend>Condiciones</legend>
+
+                        <div class="fila_inp">
+                            <label>
+                                <input type="checkbox" id="condiciones" required>
+                                He leído y acepto las condiciones
+                            </label>
+                            <span class="msg_err" id="err_legal"></span>
+                        </div>
+
+                        <div class="cont_btns">
+                            <button type="submit" class="btn_main" id="btn_enviar">
+                                <i class="fa-solid fa-paper-plane"></i> Enviar presupuesto
+                            </button>
+                            <button type="reset" class="btn_main btn_gris" id="btn_borrar">
+                                <i class="fa-solid fa-rotate-left"></i> Restablecer
+                            </button>
+                        </div>
+                    </fieldset>
+
+                    <p id="msg_form"></p>
+
+                </form>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer id="pie">
+        <div class="cont_principal cont_pie">
+            <div id="cont_redes">
+                <a href="https://instagram.com" class="red_ig"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://facebook.com" class="red_fb"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://tiktok.com" class="red_tk"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="https://whatsapp.com" class="red_wa"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+            <p><i class="fa-solid fa-location-dot"></i> Calle Plátanos 34, 46025 Valencia</p>
+            <p>BeniPark &copy; 2026</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../js/scroll.js"></script>
+    <script src="../js/presupuesto.js"></script>
+
+</body>
+
+</html>
